@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Churrascaria Gutemberg - Cardápio Premium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0f0f0f;color:#222;padding-bottom:100px;scroll-behavior:smooth}
+a{text-decoration:none}
+.topbar{background:#000;color:#ffb347;padding:8px 20px;text-align:center;font-size:.82rem;font-weight:600;letter-spacing:1px}
+.topbar span{margin:0 8px}
+.hero{min-height:92vh;background:linear-gradient(135deg,rgba(0,0,0,.8),rgba(140,20,0,.65)),url('https://images.unsplash.com/photo-1558030006-450675393462?w=1600&q=85') center/cover;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 20px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 70%,transparent,rgba(0,0,0,.5))}
+.hc{max-width:900px;position:relative;z-index:2;animation:fd 1s}
+@keyframes fd{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.badge-top{display:inline-block;background:rgba(255,193,7,.15);border:1px solid #ffc107;color:#ffc107;padding:6px 18px;border-radius:50px;font-size:.82rem;font-weight:700;margin-bottom:20px;letter-spacing:2px;backdrop-filter:blur(5px)}
+.st{color:#ffc107;font-size:1.15rem;margin-bottom:15px;letter-spacing:3px;font-weight:700}
+.hero h1{font-size:4rem;color:#fff;margin-bottom:15px;text-shadow:4px 4px 20px rgba(0,0,0,.8);line-height:1;font-weight:900;letter-spacing:-1px}
+.hero h1 span{display:block;background:linear-gradient(135deg,#ffb347,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-size:2rem;margin-top:15px;font-weight:700;letter-spacing:0}
+.hero p{font-size:1.25rem;margin:25px 0 35px;color:#f0f0f0;font-weight:400;max-width:650px;margin-left:auto;margin-right:auto}
+.hbtns{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.btn{padding:17px 38px;border-radius:50px;font-weight:700;transition:.3s;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:1.05rem;font-family:inherit}
+.btn-r{background:linear-gradient(135deg,#ff6b35,#e74c3c);color:#fff;box-shadow:0 8px 25px rgba(231,76,60,.5)}
+.btn-r:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(231,76,60,.7)}
+.btn-w{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;box-shadow:0 8px 25px rgba(37,211,102,.5)}
+.btn-w:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(37,211,102,.7)}
+.scroll-ind{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);color:#fff;font-size:1.5rem;animation:bounce 2s infinite;z-index:2}
+@keyframes bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+.stats{background:linear-gradient(135deg,#1a0a0a,#2b0b0b);color:#fff;padding:35px 20px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:100%;text-align:center;border-bottom:3px solid #e74c3c}
+.stat h3{font-size:2rem;color:#ffb347;font-weight:800;margin-bottom:3px}
+.stat p{font-size:.85rem;color:#ccc;font-weight:500}
+</style><style>
+.sobre{padding:90px 6%;background:#fff;position:relative}
+.sg{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.si{border-radius:25px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.2);position:relative;transform:rotate(-1deg);transition:.5s}
+.si:hover{transform:rotate(0) scale(1.02)}
+.si img{width:100%;height:450px;object-fit:cover;display:block;transition:.5s}
+.si::after{content:'🔥';position:absolute;bottom:20px;right:20px;background:#e74c3c;color:#fff;width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;box-shadow:0 10px 25px rgba(231,76,60,.5)}
+.stx .mini-tit{color:#e74c3c;font-weight:800;font-size:.9rem;letter-spacing:3px;margin-bottom:10px;text-transform:uppercase}
+.stx h2{font-size:2.8rem;color:#0f0f0f;margin-bottom:20px;font-weight:800;line-height:1.1;letter-spacing:-1px}
+.stx h2 span{color:#e74c3c;position:relative}
+.stx h2 span::after{content:'';position:absolute;bottom:2px;left:0;width:100%;height:8px;background:rgba(255,179,71,.4);z-index:-1}
+.stx p{color:#555;margin-bottom:15px;line-height:1.8;font-size:1.03rem}
+.bdg{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}
+.bd{background:linear-gradient(135deg,#fdf5ee,#fff0d8);padding:12px 20px;border-radius:50px;font-size:.85rem;font-weight:700;color:#c0392b;border:2px solid #f0d8b8;transition:.3s}
+.bd:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(231,76,60,.2)}
+.chead{background:linear-gradient(135deg,#0f0f0f,#2b0b0b,#5a1c0c);color:#fff;padding:70px 20px;text-align:center;position:relative;overflow:hidden}
+.chead::before{content:'🍖';position:absolute;font-size:15rem;opacity:.05;top:50%;left:50%;transform:translate(-50%,-50%)}
+.chead .mini-tit{color:#ffb347;font-weight:800;font-size:.9rem;letter-spacing:3px;margin-bottom:10px;text-transform:uppercase}
+.chead h2{font-size:2.8rem;color:#fff;font-weight:800;margin-bottom:10px;letter-spacing:-1px}
+.chead h2 span{background:linear-gradient(135deg,#ffb347,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.chead p{color:#f0d8b8;font-size:1.05rem}
+.cats{display:flex;gap:12px;padding:18px 20px;overflow-x:auto;background:#fff;position:sticky;top:0;z-index:9;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.cats::-webkit-scrollbar{display:none}
+.cat{background:#f5f5f5;border:none;padding:12px 26px;border-radius:50px;font-weight:700;cursor:pointer;white-space:nowrap;font-size:.9rem;transition:.3s;font-family:inherit;color:#555}
+.cat:hover{background:#e8e8e8;transform:translateY(-2px)}
+.cat.active{background:linear-gradient(135deg,#ff6b35,#e74c3c);color:#fff;box-shadow:0 6px 18px rgba(231,76,60,.4);transform:translateY(-2px)}
+.cont{max-width:1000px;margin:0 auto;padding:40px 20px;background:#fafafa}
+.tit{font-size:1.6rem;margin:30px 0 20px;color:#0f0f0f;display:flex;align-items:center;gap:12px;font-weight:800}
+.tit::before{content:'';width:6px;height:30px;background:linear-gradient(to bottom,#ff6b35,#ffb347);border-radius:3px}
+.prod{background:#fff;border-radius:20px;margin-bottom:18px;display:flex;align-items:center;box-shadow:0 6px 25px rgba(0,0,0,.08);transition:.4s;overflow:hidden;border:2px solid transparent;position:relative}
+.prod:hover{transform:translateY(-6px);box-shadow:0 15px 40px rgba(231,76,60,.2);border-color:#ffb347}
+.pimg{width:135px;height:135px;flex-shrink:0;background-size:cover;background-position:center;position:relative}
+.pimg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.1))}
+.info{flex:1;padding:18px 20px}
+.info h3{font-size:1.15rem;color:#0f0f0f;margin-bottom:6px;font-weight:700}
+.info p{font-size:.85rem;color:#777;margin-bottom:10px;line-height:1.4}
+.preco{color:#27ae60;font-weight:800;font-size:1.35rem}
+.preco::before{content:'A partir de ';font-size:.7rem;color:#999;font-weight:500;display:block}
+.add{background:linear-gradient(135deg,#ff6b35,#e74c3c);color:#fff;border:none;padding:14px 20px;border-radius:12px;font-weight:700;cursor:pointer;font-size:.88rem;margin:0 18px;transition:.3s;box-shadow:0 6px 18px rgba(231,76,60,.35);font-family:inherit;white-space:nowrap}
+.add:hover{transform:scale(1.1);box-shadow:0 10px 25px rgba(231,76,60,.5)}
+.add:active{transform:scale(.95)}
+.prova{background:linear-gradient(135deg,#fdf5ee,#fff);padding:80px 20px;text-align:center}
+.prova .mini-tit{color:#e74c3c;font-weight:800;font-size:.9rem;letter-spacing:3px;margin-bottom:10px;text-transform:uppercase}
+.prova h2{font-size:2.5rem;color:#0f0f0f;font-weight:800;margin-bottom:40px;letter-spacing:-1px}
+.prova h2 span{color:#e74c3c}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;max-width:1100px;margin:0 auto}
+.review{background:#fff;padding:30px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:left;transition:.3s;border-top:4px solid #ff6b35}
+.review:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.review .r-stars{color:#ffc107;font-size:1.1rem;margin-bottom:12px}
+.review p{color:#444;line-height:1.6;margin-bottom:18px;font-size:.95rem;font-style:italic}
+.review .aut{display:flex;align-items:center;gap:12px}
+.ava{width:45px;height:45px;border-radius:50%;background:linear-gradient(135deg,#ff6b35,#e74c3c);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem}
+.review .nm{font-weight:700;color:#0f0f0f;font-size:.95rem}
+.review .dt{color:#999;font-size:.78rem}
+</style><style>
+.cfixo{position:fixed;bottom:0;left:0;right:0;background:linear-gradient(135deg,#27ae60,#229954);color:#fff;padding:20px 28px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;z-index:50;box-shadow:0 -8px 30px rgba(0,0,0,.3);transition:.4s;font-weight:700}
+.cfixo.hidden{transform:translateY(100%)}
+.cfixo:hover{background:linear-gradient(135deg,#229954,#1e8449)}
+.cfixo-l{display:flex;align-items:center;font-size:1rem}
+.count{background:#fff;color:#27ae60;border-radius:50%;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;font-weight:800;margin-right:12px}
+#tfixo{font-size:1.3rem;font-weight:800}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:flex-end;justify-content:center;z-index:100;backdrop-filter:blur(6px)}
+.modal.show{display:flex}
+.mcont{background:#fff;width:100%;max-width:600px;max-height:88vh;border-radius:28px 28px 0 0;padding:28px;overflow-y:auto;animation:sl .4s}
+@keyframes sl{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.mcont h2{color:#0f0f0f;margin-bottom:20px;display:flex;justify-content:space-between;align-items:center;font-size:1.5rem;font-weight:800}
+.close{background:#f0f0f0;border:none;font-size:1.5rem;cursor:pointer;color:#666;width:38px;height:38px;border-radius:50%;transition:.3s;font-family:inherit}
+.close:hover{background:#e74c3c;color:#fff;transform:rotate(90deg)}
+.item{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #f0f0f0}
+.item h4{font-size:1.02rem;color:#0f0f0f;margin-bottom:4px;font-weight:700}
+.item p{font-size:.85rem;color:#777}
+.qc{display:flex;align-items:center;gap:10px;background:linear-gradient(135deg,#fdf5ee,#ffe4cc);padding:6px 12px;border-radius:30px}
+.qb{background:linear-gradient(135deg,#ff6b35,#e74c3c);color:#fff;border:none;width:32px;height:32px;border-radius:50%;cursor:pointer;font-weight:800;font-size:1.1rem;transition:.2s}
+.qb:hover{transform:scale(1.15)}
+.qtd{font-weight:800;min-width:25px;text-align:center;color:#0f0f0f}
+.total{background:linear-gradient(135deg,#fdf5ee,#ffe4cc);padding:22px;border-radius:15px;margin:22px 0;display:flex;justify-content:space-between;align-items:center;font-size:1.25rem;font-weight:800;color:#0f0f0f;border:2px dashed #ffb347}
+.total span:last-child{color:#27ae60;font-size:1.6rem}
+.vazio{text-align:center;padding:50px 20px;color:#999}
+.vi{font-size:4rem;margin-bottom:15px;opacity:.5}
+.fin{width:100%;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;border:none;padding:20px;border-radius:15px;font-size:1.15rem;font-weight:800;cursor:pointer;transition:.3s;box-shadow:0 8px 25px rgba(37,211,102,.4);font-family:inherit}
+.fin:hover:not(:disabled){transform:translateY(-3px);box-shadow:0 12px 30px rgba(37,211,102,.6)}
+.fin:disabled{background:#ccc;cursor:not-allowed;box-shadow:none}
+.wpp{position:fixed;bottom:95px;right:22px;background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2rem;box-shadow:0 8px 25px rgba(37,211,102,.6);z-index:40;text-decoration:none;animation:pl 2s infinite}
+@keyframes pl{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+footer{background:#0a0a0a;color:#ccc;padding:50px 20px 25px;text-align:center}
+footer h3{color:#ffb347;margin-bottom:18px;font-size:1.4rem;font-weight:800}
+footer p{margin:6px 0;font-size:.92rem}
+footer a{color:#25D366;font-weight:700}
+.copy{margin-top:25px;padding-top:20px;border-top:1px solid #222;font-size:.82rem;color:#666}
+@media(max-width:768px){.topbar{font-size:.7rem}.topbar span{display:block;margin:2px 0}.hero h1{font-size:2.5rem}.hero h1 span{font-size:1.4rem}.hero p{font-size:1rem}.stats{grid-template-columns:repeat(2,1fr);gap:15px;padding:25px 15px}.stat h3{font-size:1.5rem}.sg{grid-template-columns:1fr;gap:30px}.si img{height:280px}.stx h2{font-size:2rem;text-align:center}.chead h2{font-size:2rem}.prova h2{font-size:1.8rem}.pimg{width:100px;height:100px}.info h3{font-size:1rem}.info p{font-size:.78rem}.preco{font-size:1.15rem}.add{padding:11px 14px;font-size:.8rem;margin:0 10px}.btn{padding:14px 26px;font-size:.95rem}.sobre{padding:60px 5%}}
+@media(max-width:480px){.hero h1{font-size:2rem}.hero{min-height:85vh}.cont{padding:25px 12px}}
+</style>
+</head><body>
+
+<div class="topbar">
+<span>🚚 DELIVERY DISPONÍVEL</span>
+<span>⭐ NOTA 4.8</span>
+<span>🔥 MELHOR CHURRASCO DA CIDADE</span>
+</div>
+
+<section class="hero">
+<div class="hc">
+<div class="badge-top">⭐ RESTAURANTE PREMIADO</div>
+<h1>Churrascaria Gutemberg<span>Sabor de verdade na brasa 🔥</span></h1>
+<p>Carnes nobres, tradição familiar e o autêntico sabor do churrasco brasileiro. Peça agora e receba em casa!</p>
+<div class="hbtns">
+<a href="#cardapio" class="btn btn-r">🍖 Ver Cardápio</a>
+<a href="https://wa.me/5562983095252" target="_blank" class="btn btn-w">💬 Pedir no WhatsApp</a>
+</div>
+</div>
+<div class="scroll-ind">↓</div>
+</section>
+
+<div class="stats">
+<div class="stat"><h3>+10</h3><p>Anos de Tradição</p></div>
+<div class="stat"><h3>4.8⭐</h3><p>Avaliação</p></div>
+<div class="stat"><h3>+5k</h3><p>Clientes Felizes</p></div>
+<div class="stat"><h3>100%</h3><p>Qualidade</p></div>
+</div>
+
+<section class="sobre">
+<div class="sg">
+<div class="si"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=900&q=85" alt="Churrasco"></div>
+<div class="stx">
+<div class="mini-tit">★ Nossa História</div>
+<h2>Tradição que se <span>sente no sabor</span></h2>
+<p>A <strong>Churrascaria Gutemberg</strong> é referência em Firminópolis há mais de uma década. Servimos o melhor churrasco da região com carnes cuidadosamente selecionadas e preparadas na brasa.</p>
+<p>Nosso compromisso é oferecer qualidade excepcional, atendimento caloroso e aquele sabor inconfundível que só a verdadeira tradição familiar pode entregar.</p>
+<div class="bdg">
+<span class="bd">🔥 Carnes Premium</span>
+<span class="bd">👨‍👩‍👧 Ambiente Familiar</span>
+<span class="bd">⭐ Nota 4.8</span>
+<span class="bd">🚚 Delivery Rápido</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="cardapio" class="chead">
+<div class="mini-tit">★ Cardápio Completo</div>
+<h2>Escolha o seu <span>favorito</span></h2>
+<p>Monte seu pedido e finalize pelo WhatsApp em segundos</p>
+</section>
+
+<div class="cats">
+<button class="cat active" onclick="filtrar('todos',this)">🍽️ Todos</button>
+<button class="cat" onclick="filtrar('espetinhos',this)">🍢 Espetinhos</button>
+<button class="cat" onclick="filtrar('refeicoes',this)">🍖 Refeições</button>
+<button class="cat" onclick="filtrar('bebidas',this)">🍺 Bebidas</button>
+</div>
+
+<div class="cont" id="lista"></div>
+
+<section class="prova">
+<div class="mini-tit">★ Depoimentos</div>
+<h2>O que nossos <span>clientes dizem</span></h2>
+<div class="reviews">
+<div class="review">
+<div class="r-stars">★★★★★</div>
+<p>"Churrasco simplesmente maravilhoso! As carnes são de primeira qualidade e o atendimento é excelente. Virou o queridinho da família!"</p>
+<div class="aut"><div class="ava">M</div><div><div class="nm">Maria Silva</div><div class="dt">Há 2 semanas</div></div></div>
+</div>
+<div class="review">
+<div class="r-stars">★★★★★</div>
+<p>"Melhor picanha da região, sem dúvidas! Ambiente aconchegante e preço justo. Recomendo de olhos fechados!"</p>
+<div class="aut"><div class="ava">J</div><div><div class="nm">João Santos</div><div class="dt">Há 1 mês</div></div></div>
+</div>
+<div class="review">
+<div class="r-stars">★★★★★</div>
+<p>"Pedi o combo família e foi um sucesso! Todos amaram, carnes no ponto perfeito. Voltarei sempre!"</p>
+<div class="aut"><div class="ava">C</div><div><div class="nm">Carlos Oliveira</div><div class="dt">Há 3 semanas</div></div></div>
+</div>
+</div>
+</section>
+
+<div class="cfixo hidden" id="cfixo" onclick="abrir()">
+<div class="cfixo-l"><span class="count" id="cnt">0</span>Ver Carrinho 🛒</div>
+<div id="tfixo">R$ 0,00</div>
+</div>
+
+<div class="modal" id="modal">
+<div class="mcont">
+<h2>🛒 Seu Pedido <button class="close" onclick="fechar()">×</button></h2>
+<div id="itens"></div>
+<div class="total"><span>Total:</span><span id="tmodal">R$ 0,00</span></div>
+<button class="fin" id="btnFin" onclick="finalizar()">📱 Finalizar pelo WhatsApp</button>
+</div>
+</div>
+
+<a href="https://wa.me/5562983095252" target="_blank" class="wpp">💬</a>
+
+<footer>
+<h3>🔥 Churrascaria Gutemberg</h3>
+<p>📍 GO-060, Firminópolis - GO</p>
+<p>📞 <a href="tel:+5562983095252">(62) 98309-5252</a></p>
+<p>⭐ 4.8/5 - Avaliação real de clientes</p>
+<p>🕐 Aberto todos os dias</p>
+<div class="copy">© 2024 Churrascaria Gutemberg. Todos os direitos reservados.</div>
+</footer><script>
+const produtos=[
+{id:1,nome:"Espetinho de Carne",desc:"Carne bovina suculenta",preco:8,cat:"espetinhos",img:"https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=300&q=80"},
+{id:2,nome:"Espetinho de Frango",desc:"Frango temperado",preco:7,cat:"espetinhos",img:"https://images.unsplash.com/photo-1432139509613-5c4255815697?w=300&q=80"},
+{id:3,nome:"Espetinho de Linguiça",desc:"Linguiça artesanal",preco:8,cat:"espetinhos",img:"https://images.unsplash.com/photo-1558030006-450675393462?w=300&q=80"},
+{id:4,nome:"Espetinho de Coração",desc:"Coração de frango",preco:7,cat:"espetinhos",img:"https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=300&q=80"},
+{id:5,nome:"Espetinho de Queijo",desc:"Queijo coalho grelhado",preco:9,cat:"espetinhos",img:"https://images.unsplash.com/photo-1625944525533-473f1b3d9684?w=300&q=80"},
+{id:6,nome:"Picanha na Brasa",desc:"300g com acompanhamentos",preco:59.9,cat:"refeicoes",img:"https://images.unsplash.com/photo-1558030006-450675393462?w=300&q=80"},
+{id:7,nome:"Costela Assada",desc:"Costela + arroz e farofa",preco:49.9,cat:"refeicoes",img:"https://images.unsplash.com/photo-1544025162-d76694265947?w=300&q=80"},
+{id:8,nome:"Frango Grelhado",desc:"Peito com salada",preco:32.9,cat:"refeicoes",img:"https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=300&q=80"},
+{id:9,nome:"Combo Família",desc:"Mix para 4 pessoas",preco:119.9,cat:"refeicoes",img:"https://images.unsplash.com/photo-1587334207407-0fe2661f4caa?w=300&q=80"},
+{id:10,nome:"Coca-Cola 350ml",desc:"Lata gelada",preco:6,cat:"bebidas",img:"https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=300&q=80"},
+{id:11,nome:"Guaraná 350ml",desc:"Lata gelada",preco:6,cat:"bebidas",img:"https://images.unsplash.com/photo-1624552184280-9e9631bbeee9?w=300&q=80"},
+{id:12,nome:"Cerveja Long Neck",desc:"Heineken gelada",preco:9,cat:"bebidas",img:"https://images.unsplash.com/photo-1608270586620-248524c67de9?w=300&q=80"},
+{id:13,nome:"Suco Natural 500ml",desc:"Laranja ou maracujá",preco:10,cat:"bebidas",img:"https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=300&q=80"},
+{id:14,nome:"Água Mineral 500ml",desc:"Com ou sem gás",preco:4,cat:"bebidas",img:"https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=300&q=80"}
+];
+let carrinho=[];
+let filtro='todos';
+const grupos={espetinhos:'🍢 Espetinhos',refeicoes:'🍖 Refeições',bebidas:'🍺 Bebidas'};
+
+function fmt(v){return 'R$ '+v.toFixed(2).replace('.',',')}
+
+function render(){
+const lista=document.getElementById('lista');
+let html='';
+if(filtro==='todos'){
+for(let c in grupos){
+html+=`<h2 class="tit">${grupos[c]}</h2>`;
+produtos.filter(p=>p.cat===c).forEach(p=>html+=card(p));
+}
+}else{
+html+=`<h2 class="tit">${grupos[filtro]}</h2>`;
+produtos.filter(p=>p.cat===filtro).forEach(p=>html+=card(p));
+}
+lista.innerHTML=html;
+}
+
+function card(p){
+return `<div class="prod"><div class="pimg" style="background-image:url('${p.img}')"></div><div class="info"><h3>${p.nome}</h3><p>${p.desc}</p><div class="preco">${fmt(p.preco)}</div></div><button class="add" onclick="addItem(${p.id})">+ Adicionar</button></div>`;
+}
+
+function filtrar(c,btn){
+filtro=c;
+document.querySelectorAll('.cat').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+render();
+}
+
+function addItem(id){
+const p=produtos.find(x=>x.id===id);
+const existe=carrinho.find(x=>x.id===id);
+if(existe){existe.qtd++}else{carrinho.push({...p,qtd:1})}
+atualizar();
+const btn=event.target;
+const txt=btn.innerText;
+btn.innerText='✓ Adicionado';
+btn.style.background='#27ae60';
+setTimeout(()=>{btn.innerText=txt;btn.style.background=''},800);
+}
+
+function alterar(id,d){
+const i=carrinho.find(x=>x.id===id);
+if(!i)return;
+i.qtd+=d;
+if(i.qtd<=0)carrinho=carrinho.filter(x=>x.id!==id);
+atualizar();
+renderCarrinho();
+}
+
+function atualizar(){
+const qtd=carrinho.reduce((s,i)=>s+i.qtd,0);
+const total=carrinho.reduce((s,i)=>s+i.preco*i.qtd,0);
+document.getElementById('cnt').innerText=qtd;
+document.getElementById('tfixo').innerText=fmt(total);
+document.getElementById('tmodal').innerText=fmt(total);
+const cfixo=document.getElementById('cfixo');
+if(qtd>0)cfixo.classList.remove('hidden');else cfixo.classList.add('hidden');
+document.getElementById('btnFin').disabled=qtd===0;
+}
+
+function renderCarrinho(){
+const cont=document.getElementById('itens');
+if(carrinho.length===0){cont.innerHTML='<div class="vazio"><div class="vi">🛒</div>Carrinho vazio</div>';return}
+let html='';
+carrinho.forEach(i=>{
+html+=`<div class="item"><div><h4>${i.nome}</h4><p>${fmt(i.preco)} un.</p></div><div class="qc"><button class="qb" onclick="alterar(${i.id},-1)">−</button><span class="qtd">${i.qtd}</span><button class="qb" onclick="alterar(${i.id},1)">+</button></div></div>`;
+});
+cont.innerHTML=html;
+}
+
+function abrir(){renderCarrinho();document.getElementById('modal').classList.add('show')}
+function fechar(){document.getElementById('modal').classList.remove('show')}
+
+function finalizar(){
+if(carrinho.length===0)return;
+let msg='*🔥 NOVO PEDIDO - Churrascaria Gutemberg*%0A%0A';
+msg+='*Itens:*%0A';
+let total=0;
+carrinho.forEach(i=>{
+const sub=i.preco*i.qtd;
+total+=sub;
+msg+=`▫️ ${i.qtd}x ${i.nome} - ${fmt(sub)}%0A`;
+});
+msg+=`%0A*TOTAL: ${fmt(total)}*%0A%0A`;
+msg+='Aguardo confirmação! 🙏';
+window.open('https://wa.me/5562983095252?text='+msg,'_blank');
+}
+
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')fechar()});
+
+render();
+atualizar();
+</script>
+</body>
+</html>
